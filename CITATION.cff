@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or analysis, please cite it as below. Results are exploratory until the tagged release."
+title: "Early-season Boro rice yield forecasting in Bangladesh with Sentinel-1/2 and ERA5-Land"
+# TODO: confirm author order with the supervisor before the Zenodo release.
+authors:
+  - family-names: Mahmud
+    given-names: Rijuan
+    affiliation: North South University
+  - family-names: Islam
+    given-names: Md Redwan
+    affiliation: North South University
+  - family-names: Rahman
+    given-names: Md. Ashikur
+    affiliation: North South University
+  - family-names: Mulk
+    given-names: Md. Mansur ul
+    affiliation: North South University
+repository-code: "https://github.com/Rijuanmahmud11469/boro-yield-bangladesh"
+date-released: 2026-12-11
+version: "0.3.0"

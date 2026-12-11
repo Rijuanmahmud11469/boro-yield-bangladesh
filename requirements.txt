@@ -1,0 +1,9 @@
+# Check this list against the imports in blast_pipeline/ and pin the versions
+# you actually use:  pip freeze | grep -iE "earthengine|pandas|numpy|scikit|scipy|matplotlib|openpyxl"
+earthengine-api
+pandas
+numpy
+scikit-learn
+scipy
+matplotlib
+openpyxl
